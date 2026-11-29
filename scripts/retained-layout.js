@@ -4,11 +4,11 @@ const crypto = require("node:crypto");
 
 // These are public, already served artifacts from the exact parent release.
 // A new graph change requires a separately reviewed parent and delta contract.
-const PARENT_REVISION = "311f34de985869b7d88300443e176af99e8c945c";
-const PARENT_GRAPH_SHA256 = "98209bd59705ce2f60d7c6102c728214c6877fb748be7c54e96fd380ab2606fb";
-const PARENT_GRAPH_BYTES = 3272289;
-const POSITIONS_SHA256 = "7442513fe44c15b3cf0379a2a711ca3b34efabbc3a2ebb3186b0d36a57241ede";
-const CONTRACT_SHA256 = "814fb770f1f1936bc2582f702643b107451777dd2120e4a04280d9665812a3ea";
+const PARENT_REVISION = "3efd69136884783b2315110c0aa3f1b174339612";
+const PARENT_GRAPH_SHA256 = "ca0b59608b09e9faca506c3cef90c0294f3908950a8482fe6bebf04723a4701b";
+const PARENT_GRAPH_BYTES = 3273934;
+const POSITIONS_SHA256 = "ae36980df975013c648b2eb803d02cca33f616f57fcda55f7748c0481ca46c42";
+const CONTRACT_SHA256 = "ba52058dc66456c22def0e11308d55a444876fd5faa7b38a85f3ead08b695aa7";
 const NODE_COUNT_FIELDS = [
   "publication_count",
   "mapped_publication_count",
